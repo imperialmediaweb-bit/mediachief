@@ -7,6 +7,14 @@ const nextConfig = {
   images: {
     remotePatterns: [{ protocol: "https", hostname: "**" }],
   },
+  // 20.12.2026 — blog articles merged/renamed for search; old addresses keep working.
+  async redirects() {
+    return [
+      { source: "/blog/what-is-a-wire-service", destination: "/blog/press-release-distribution", permanent: true },
+      { source: "/blog/press-release-guide", destination: "/blog/how-to-write-a-press-release", permanent: true },
+      { source: "/blog/why-50-newspapers", destination: "/blog/local-news-press-release", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

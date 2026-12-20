@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/data/site";
-import { getAllSlugs } from "@/lib/mdx";
+import { getAllPosts } from "@/lib/mdx";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = SITE.url;
@@ -17,9 +17,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/legal/cookies`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.3 },
   ];
 
-  const blog = getAllSlugs().map((slug) => ({
-    url: `${base}/blog/${slug}`,
-    lastModified: now,
+  // 20.12.2026: the real revision date, so search engines see which articles changed.
+  const blog = getAllPosts().map((p) => ({
+    url: `${base}/blog/${p.slug}`,
+    lastModified: new Date(p.updated || p.date),
     changeFrequency: "monthly" as const,
     priority: 0.6,
   }));

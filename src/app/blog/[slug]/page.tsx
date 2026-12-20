@@ -30,6 +30,7 @@ export async function generateMetadata({
     openGraph: {
       type: "article",
       publishedTime: post.date,
+      modifiedTime: post.updated || post.date,
       authors: [post.author || SITE.name],
       title: post.title,
       description: post.excerpt,
@@ -51,6 +52,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
+    dateModified: post.updated || post.date,
     author: { "@type": "Organization", name: post.author || SITE.name },
     publisher: {
       "@type": "Organization",
@@ -60,12 +62,45 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     mainEntityOfPage: `${SITE.url}/blog/${post.slug}`,
   };
 
+  const faqJsonLd =
+    post.faq && post.faq.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: post.faq.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
+          })),
+        }
+      : null;
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
+      { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE.url}/blog` },
+      { "@type": "ListItem", position: 3, name: post.title, item: `${SITE.url}/blog/${post.slug}` },
+    ],
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
 
       <article>
         <header className="bg-brand-navy text-white">
@@ -83,6 +118,9 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               <span className="inline-flex items-center gap-2">
                 <Calendar className="h-4 w-4" /> {formatDate(post.date)}
               </span>
+              {post.updated && post.updated !== post.date && (
+                <span>Updated {formatDate(post.updated)}</span>
+              )}
               <span className="inline-flex items-center gap-2">
                 <Clock className="h-4 w-4" /> {post.readingMinutes} min read
               </span>
@@ -121,6 +159,17 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                   },
                 }}
               />
+              {post.faq && post.faq.length > 0 && (
+                <>
+                  <h2 id="faq">Frequently asked questions</h2>
+                  {post.faq.map((f) => (
+                    <div key={f.q}>
+                      <h3>{f.q}</h3>
+                      <p>{f.a}</p>
+                    </div>
+                  ))}
+                </>
+              )}
             </div>
           </div>
         </div>

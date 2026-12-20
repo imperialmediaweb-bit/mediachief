@@ -14,6 +14,10 @@ export interface PostMeta {
   author?: string;
   tags?: string[];
   readingMinutes: number;
+  /** 20.12.2026: last real revision (dateModified); falls back to `date`. */
+  updated?: string;
+  /** 20.12.2026: questions shown at the end of the article and sent as FAQPage. */
+  faq?: { q: string; a: string }[];
 }
 
 export interface Post extends PostMeta {
@@ -36,6 +40,12 @@ function readPostFile(filename: string): Post | null {
     author: data.author ? String(data.author) : "The Media Chief Team",
     tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
     readingMinutes: Math.max(1, Math.round(stats.minutes)),
+    updated: data.updated ? String(data.updated) : undefined,
+    faq: Array.isArray(data.faq)
+      ? data.faq
+          .filter((f: unknown) => f && typeof f === "object" && "q" in (f as object) && "a" in (f as object))
+          .map((f: { q: unknown; a: unknown }) => ({ q: String(f.q), a: String(f.a) }))
+      : undefined,
     content,
   };
 }
