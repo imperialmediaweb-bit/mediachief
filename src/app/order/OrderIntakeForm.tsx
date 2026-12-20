@@ -464,7 +464,7 @@ export function OrderIntakeForm({ packageId, label, price, states, casino }: Pro
       <div>
         <h2 className="font-serif text-lg font-bold text-brand-navy">How fast do you want it out?</h2>
         <p className="mt-1 text-sm text-slate-600">
-          All 50 newspapers either way — this only changes how long it takes to get there.
+          All 49 newspapers either way — this only changes how long it takes to get there.
         </p>
         <div className="mt-4 space-y-2">
           {PACES.map((option) => (

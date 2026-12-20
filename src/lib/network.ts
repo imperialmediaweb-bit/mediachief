@@ -1,6 +1,6 @@
 /**
  * The link to the publishing network — the NEWS application that actually runs
- * the 50 U.S. newspapers.
+ * the 49 U.S. newspapers.
  *
  * Media Chief is the shop: it takes the order, the article and the money. The
  * articles go live over there, where each campaign owns a token and a public
@@ -10,7 +10,7 @@
  *
  * The network counts progress from its own `order_placements` — one row per
  * site an article actually went live on, written the moment it is inserted. So
- * "31 of 50" here is a counted fact, not a status field anyone had to update.
+ * "31 of 49" here is a counted fact, not a status field anyone had to update.
  *
  * Configure in Railway, on this service:
  *   NETWORK_URL = https://alabama-express.com   (any newspaper — same app)

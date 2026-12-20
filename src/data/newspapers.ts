@@ -23,7 +23,7 @@ export const NEWSPAPERS: Newspaper[] = [
   { name: "New York Express", region: "Northeast", type: "local", state: "New York", url: "https://newyork-express.com" },
   { name: "Pennsylvania Express", region: "Northeast", type: "local", state: "Pennsylvania", url: "https://www.pennsylvaniaexpres.com" },
 
-  // ---------------- Midwest (12) ----------------
+  // ---------------- Midwest (11) ----------------
   { name: "Illinois Express", region: "Midwest", type: "local", state: "Illinois", url: "https://www.illinoiseexpres.com" },
   { name: "Indiana Express", region: "Midwest", type: "local", state: "Indiana", url: "https://www.indianaexpres.com" },
   { name: "Michigan Express", region: "Midwest", type: "local", state: "Michigan", url: "https://michigan-express.com" },
@@ -35,11 +35,10 @@ export const NEWSPAPERS: Newspaper[] = [
   { name: "Missouri Express", region: "Midwest", type: "local", state: "Missouri", url: "https://missouri-express.com" },
   { name: "Nebraska Express", region: "Midwest", type: "local", state: "Nebraska", url: "https://nebraska-express.com" },
   { name: "North Dakota Express", region: "Midwest", type: "local", state: "North Dakota", url: "https://northdakota-express.com" },
-  { name: "South Dakota Express", region: "Midwest", type: "local", state: "South Dakota", url: "https://southdakota-express.com" },
 
   // ---------------- South (16) ----------------
   { name: "Delaware Express", region: "South", type: "local", state: "Delaware", url: "https://delaware-express.com" },
-  { name: "Florida Express", region: "South", type: "local", state: "Florida", url: "https://www.florida-expres.com" },
+  { name: "Florida Express", region: "South", type: "local", state: "Florida", url: "https://florida-expres.com" },
   { name: "Georgia Express", region: "South", type: "local", state: "Georgia", url: "https://www.georgia-express.com" },
   { name: "Maryland Express", region: "South", type: "local", state: "Maryland", url: "https://maryland-express.com" },
   { name: "North Carolina Express", region: "South", type: "local", state: "North Carolina", url: "https://www.northcarolinasexpress.com" },

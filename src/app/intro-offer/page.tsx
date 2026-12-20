@@ -62,7 +62,7 @@ const INCLUDED = [
   {
     icon: Newspaper,
     title: `${N} publications, one order`,
-    description: `One newspaper in every state, across the Northeast, Midwest, South and West. One article, sent once.`,
+    description: `One newspaper in 49 states, across the Northeast, Midwest, South and West. One article, sent once.`,
   },
   {
     icon: Award,
@@ -186,7 +186,7 @@ const CONDITIONS = [
 const FAQ = [
   {
     q: "What is the 3-day Facebook promotion?",
-    a: "A paid Facebook ad for your article, running 3 days, included in the price. When you order you pick one of the 50 newspapers (or let us choose); we target its state. We set it up by hand and check the article first, because Facebook does not allow ads on some topics such as politics or gambling — if that applies, we tell you before anything runs.",
+    a: "A paid Facebook ad for your article, running 3 days, included in the price. When you order you pick one of the 49 newspapers (or let us choose); we target its state. We set it up by hand and check the article first, because Facebook does not allow ads on some topics such as politics or gambling — if that applies, we tell you before anything runs.",
   },
   {
     q: `How can all ${N} newspapers cost only ${PRICE}?`,

@@ -21,7 +21,7 @@ function newThreadId(): string {
 const GREETING: Msg = {
   role: "assistant",
   content:
-    "Hi! Ask me anything about publishing in our 50 newspapers — prices, timing, how it works. Want the full newspaper list? Just leave your email. Want to talk with a real person from our team? Tap “Talk with a real person” below.",
+    "Hi! Ask me anything about publishing in our 49 newspapers — prices, timing, how it works. Want the full newspaper list? Just leave your email. Want to talk with a real person from our team? Tap “Talk with a real person” below.",
 };
 
 /** Site chat, answered by AI; conversations with an email reach the owner. */

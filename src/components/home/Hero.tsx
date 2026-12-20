@@ -39,7 +39,7 @@ export function Hero() {
           <h1 className="mt-6 font-serif text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
             Your article in{" "}
             <span className="relative whitespace-nowrap text-brand-gold">
-              50 newspapers
+              49 newspapers
               <svg
                 aria-hidden="true"
                 viewBox="0 0 400 20"
@@ -54,11 +54,11 @@ export function Hero() {
                 />
               </svg>
             </span>{" "}
-            across all 50 states in 24h.
+            across all 49 states in 24h.
           </h1>
 
           <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/85">
-            Fast press release distribution across 50 U.S. newspapers — one in every state.
+            Fast press release distribution across 49 U.S. newspapers — one per state.
             You get a complete PDF report with every link.
             Permanent publication, SEO backlinks included.
           </p>
@@ -82,7 +82,7 @@ export function Hero() {
           </div>
 
           <ul className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-white/80">
-            {["24h delivery", "PDF report included", "Permanent publication", "50 SEO backlinks"].map(
+            {["24h delivery", "PDF report included", "Permanent publication", "49 SEO backlinks"].map(
               (item) => (
                 <li key={item} className="flex items-center gap-2">
                   <CheckCircle2 className="h-4 w-4 text-brand-gold" /> {item}
@@ -126,7 +126,7 @@ function HeroVisual() {
         </div>
 
         <h3 className="mt-4 font-serif text-xl font-bold leading-tight">
-          Your company, on the front page of newspapers in every U.S. state
+          Your company, on the front page of newspapers in 49 U.S. states
         </h3>
 
         <div className="mt-3 grid gap-3 sm:grid-cols-[1fr_0.7fr]">

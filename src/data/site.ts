@@ -2,9 +2,9 @@ export const SITE = {
   name: "Media Chief",
   domain: "media-chief.com",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://media-chief.com",
-  tagline: "Your article in 50 U.S. newspapers — one in every state — within 24h",
+  tagline: "Your article in 49 U.S. newspapers — one per state — within 24h",
   description:
-    "Press release distribution service across 50 U.S. newspapers, one in every state. 24h delivery, PDF report, permanent links.",
+    "Press release distribution service across 49 U.S. newspapers, one per state. 24h delivery, PDF report, permanent links.",
   email: "contact@media-chief.com",
   // No US line yet: a placeholder number read as fake to every US visitor.
   // Empty hides the phone everywhere; email and the site chat are the contact.
@@ -55,7 +55,7 @@ export const FOOTER_LINKS = {
 };
 
 export const STATS = [
-  { value: "50", label: "partner newspapers" },
+  { value: "49", label: "partner newspapers" },
   { value: "4", label: "U.S. regions covered" },
   { value: "24h", label: "delivery time" },
   { value: "10k+", label: "articles published" },

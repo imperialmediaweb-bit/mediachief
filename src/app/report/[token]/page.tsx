@@ -238,8 +238,8 @@ export default async function ReportPage({ params }: { params: { token: string }
       ) : (
         <p className="mt-10 rounded-xl bg-slate-50 p-5 text-sm leading-relaxed text-slate-600">
           {article
-            ? `Your article is being published across our ${TOTAL_NEWSPAPERS} newspapers, one in every state.`
-            : "As soon as we have your article, it goes out across our newspapers, one in every state."}{" "}
+            ? `Your article is being published across our ${TOTAL_NEWSPAPERS} newspapers, one per state.`
+            : "As soon as we have your article, it goes out across our newspapers, one per state."}{" "}
           This page refreshes by itself — every link appears here, with its date and time, as soon as
           it is live. Keep this link: it stays valid permanently.
         </p>

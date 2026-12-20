@@ -15,9 +15,9 @@ import { PackagesStructuredData } from "@/components/seo/StructuredData";
 import { Mail } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Packages and pricing — Distribution across 50 U.S. newspapers",
+  title: "Packages and pricing — Distribution across 49 U.S. newspapers",
   description:
-    "Media Chief packages: Local ($49), Regional ($94), National 50 ($149). Casino/iGaming variants and Bronze/Silver/Gold/Platinum monthly subscriptions.",
+    "Media Chief packages: Local ($49), Regional ($94), National 49 ($149). Casino/iGaming variants and Bronze/Silver/Gold/Platinum monthly subscriptions.",
   alternates: { canonical: "/packages" },
 };
 
@@ -41,7 +41,7 @@ export default function PackagesPage() {
           <p className="eyebrow text-brand-gold">Transparent pricing</p>
           <h1 className="h1 mt-3 text-white">Packages for every need</h1>
           <p className="lead mx-auto mt-6 max-w-2xl text-white/85">
-            From a single article in one state newspaper, to nationwide publication across 50
+            From a single article in one state newspaper, to nationwide publication across 49
             newspapers or monthly subscriptions. Pick the package that fits your business.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
@@ -146,7 +146,7 @@ export default function PackagesPage() {
                   <Mail className="h-3.5 w-3.5" /> Free • PDF by email
                 </div>
                 <h3 className="mt-5 font-serif text-3xl font-bold sm:text-4xl">
-                  Want the full list of all 50 newspapers?
+                  Want the full list of all 49 newspapers?
                 </h3>
                 <p className="mt-4 text-white/85 leading-relaxed">
                   Fill in the form and within 2 minutes we&apos;ll email you the PDF with every

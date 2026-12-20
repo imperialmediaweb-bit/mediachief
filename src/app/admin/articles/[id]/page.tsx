@@ -161,7 +161,7 @@ export default async function AdminArticlePage({ params }: { params: { id: strin
                 label="Wording"
                 value={
                   row.identicalText
-                    ? "Their exact text on all 50"
+                    ? "Their exact text on all 49"
                     : "A distinct version per newspaper"
                 }
               />

@@ -31,7 +31,7 @@ export async function sendNetworkList(to: string, name?: string) {
     subject: `The full list of our ${TOTAL_NEWSPAPERS} newspapers`,
     replyTo: process.env.CONTACT_EMAIL || SITE.email,
     html: wrapEmail(
-      `Our ${TOTAL_NEWSPAPERS} newspapers, one in every state`,
+      `Our ${TOTAL_NEWSPAPERS} newspapers, one per state`,
       `
       <p>Hi ${escapeHtml(firstName)},</p>
       <p>Here is the full network. Click any name to see the newspaper live.</p>

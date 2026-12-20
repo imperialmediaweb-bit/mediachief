@@ -16,7 +16,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Our newspaper network",
   description:
-    "Media Chief distributes across a nationwide network of 50 newspapers, one in every state.",
+    "Media Chief distributes across a nationwide network of 49 newspapers, one per state.",
   alternates: { canonical: "/our-network" },
   robots: { index: false, follow: false },
 };
@@ -124,7 +124,7 @@ export default async function OurNetworkPage() {
         <div className="container">
           <div className="max-w-2xl">
             <p className="eyebrow">See the network</p>
-            <h2 className="h2 mt-2">50 real newspapers, one in every state</h2>
+            <h2 className="h2 mt-2">49 real newspapers, one per state</h2>
             <p className="lead mt-4">
               These are the papers your story is published in. Each card shows the paper&apos;s
               homepage and its latest story, live.{" "}
@@ -136,7 +136,7 @@ export default async function OurNetworkPage() {
           </div>
           <div className="mt-10 text-center">
             <Button asChild variant="gold" size="lg">
-              <Link href="/offer">Publish in all 50 newspapers</Link>
+              <Link href="/offer">Publish in all 49 newspapers</Link>
             </Button>
           </div>
         </div>
@@ -185,7 +185,7 @@ export default async function OurNetworkPage() {
                 </div>
                 <p className="mt-4 text-sm text-slate-600">
                   Every state gets its own publication, all included in the{" "}
-                  <strong className="text-brand-navy">National 50</strong> package and in every
+                  <strong className="text-brand-navy">National 49</strong> package and in every
                   subscription.
                 </p>
               </div>

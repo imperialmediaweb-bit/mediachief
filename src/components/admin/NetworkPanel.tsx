@@ -86,7 +86,7 @@ export function NetworkPanel({
       }
       else {
         setNote(
-          `${data.placed} of 50 placed.` + (data.emailed ? ` Publication email sent to ${data.emailed}.` : "")
+          `${data.placed} of 49 placed.` + (data.emailed ? ` Publication email sent to ${data.emailed}.` : "")
         );
       }
       router.refresh();
@@ -112,7 +112,7 @@ export function NetworkPanel({
       <h2 className="font-semibold text-brand-navy">Publishing network</h2>
       <p className="mt-1 text-sm text-slate-600">
         {inNetwork
-          ? `In the network — ${publishedCount} of 50 newspapers placed.`
+          ? `In the network — ${publishedCount} of 49 newspapers placed.`
           : "Not in the network yet."}
       </p>
       <p className="mt-1 text-xs text-slate-500">

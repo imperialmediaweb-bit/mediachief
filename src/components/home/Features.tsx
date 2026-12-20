@@ -10,8 +10,8 @@ import {
 const FEATURES = [
   {
     icon: Newspaper,
-    title: "50 partner newspapers",
-    description: "One newspaper in every U.S. state — coverage across all 4 regions.",
+    title: "49 partner newspapers",
+    description: "One newspaper in 49 U.S. states — coverage across all 4 regions.",
   },
   {
     icon: Search,
