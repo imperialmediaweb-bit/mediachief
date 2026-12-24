@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/data/site";
 import { getAllPosts } from "@/lib/mdx";
+import { NEWSPAPERS } from "@/data/newspapers";
+import { STATES, stateSlug } from "@/data/states";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = SITE.url;
@@ -12,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/about`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.6 },
     { url: `${base}/contact`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.6 },
     { url: `${base}/blog`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.7 },
+    { url: `${base}/press-release`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.9 },
     { url: `${base}/legal/terms`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.3 },
     { url: `${base}/legal/privacy`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.3 },
     { url: `${base}/legal/cookies`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.3 },
@@ -25,7 +28,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
+  // One page per state, each carrying that state's own newspaper and cities.
+  // These are service pages, not the network listing, so they are indexed.
+  const states = NEWSPAPERS.filter((n) => n.state && STATES[n.state]).map((n) => ({
+    url: `${base}/press-release/${stateSlug(n.state!)}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
   // NOTE: /our-network, /order and /admin/* are intentionally EXCLUDED
   // from the sitemap to protect the network from indexing.
-  return [...staticPages, ...blog];
+  return [...staticPages, ...states, ...blog];
 }
