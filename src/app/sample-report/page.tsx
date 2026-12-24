@@ -74,7 +74,7 @@ export default function SampleReportPage() {
               Your {TOTAL_NEWSPAPERS} links
             </h2>
             <p className="text-xs text-slate-500">
-              Permanent · dofollow · indexed by search engines
+              Permanent · indexed by search engines · marked as sponsored
             </p>
           </div>
 

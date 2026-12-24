@@ -181,7 +181,7 @@ export default async function ReportPage({ params }: { params: { token: string }
             <h2 className="font-serif text-xl font-bold text-brand-navy">
               Your {rows.length} links{done ? "" : ` · ${TOTAL_NEWSPAPERS - rows.length} more on the way`}
             </h2>
-            <p className="text-xs text-slate-500">Permanent · dofollow · indexed by search engines</p>
+            <p className="text-xs text-slate-500">Permanent · indexed by search engines · marked as sponsored</p>
           </div>
           <div className="mt-4 overflow-hidden rounded-xl border border-slate-200 bg-white">
             <table className="w-full text-left text-sm">

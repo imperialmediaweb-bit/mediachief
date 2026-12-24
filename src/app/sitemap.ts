@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/contact`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.6 },
     { url: `${base}/blog`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.7 },
     { url: `${base}/press-release`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.9 },
+    { url: `${base}/vs-wire-services`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${base}/legal/terms`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.3 },
     { url: `${base}/legal/privacy`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.3 },
     { url: `${base}/legal/cookies`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.3 },

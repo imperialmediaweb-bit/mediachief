@@ -17,6 +17,14 @@
 - [Do press releases help SEO?](https://media-chief.com/blog/seo-press-releases)
 - [Local news press release: why 49 newspapers beat one big name](https://media-chief.com/blog/local-news-press-release)
 
+## How Media Chief compares to a press release wire
+
+- [Media Chief vs a press release wire](https://media-chief.com/vs-wire-services) — what $149 buys, and when a wire is the better choice
+- A wire distributes a release into newsrooms and syndication; Media Chief publishes the article directly on 49 US local news sites it operates and returns every URL.
+- Every link in a paid placement is rel="sponsored nofollow", as Google requires. Media Chief does not sell dofollow links.
+- Every article carries a sponsored-content disclosure. It is not optional.
+- Media Chief does not promise journalist pickup, traffic figures or rankings.
+
 ## Press release distribution by state
 
 One newspaper per state. $49 for a single state, $149 for all 49. Each page lists that state's newspaper and the cities it reaches.

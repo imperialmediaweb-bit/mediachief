@@ -68,10 +68,10 @@ const BENEFITS = [
 const CONDITIONS = [
   "Permanent article on our site.",
   "One day of exposure on the homepage.",
-  "3 images and 3 dofollow links included.",
+  "3 images and up to 3 links to your site included.",
   "Article writing services — on request.",
   "We accept any type of content.",
-  "We do not add a sponsored tag to articles.",
+  "Every article carries a sponsored-content line, as US disclosure rules require.",
 ];
 
 export default function OfferPage() {
