@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { Mail, Phone, MapPin, Clock, Facebook, Linkedin } from "lucide-react";
+import { NEWSPAPERS } from "@/data/newspapers";
+import { STATES, stateSlug } from "@/data/states";
 import { Logo } from "@/components/Logo";
 import { SITE, FOOTER_LINKS } from "@/data/site";
 
@@ -64,6 +66,29 @@ export function Footer() {
               </li>
             </ul>
           </div>
+        </div>
+
+        {/* Every state page, reachable from every page. Forty-nine pages that
+            only the sitemap links to are forty-nine pages a crawler finds last
+            and a reader never finds at all. */}
+        <div className="mt-12 border-t border-white/10 pt-8">
+          <h3 className="text-sm font-semibold text-white">
+            Press release distribution by state
+          </h3>
+          <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs">
+            {NEWSPAPERS.filter((n) => n.state && STATES[n.state])
+              .sort((a, b) => a.state!.localeCompare(b.state!))
+              .map((n) => (
+                <li key={n.name}>
+                  <Link
+                    href={`/press-release/${stateSlug(n.state!)}`}
+                    className="text-white/60 transition-colors hover:text-white"
+                  >
+                    {n.state}
+                  </Link>
+                </li>
+              ))}
+          </ul>
         </div>
 
         <div className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-8 md:flex-row md:items-center md:justify-between">

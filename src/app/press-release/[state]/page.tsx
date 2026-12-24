@@ -55,7 +55,7 @@ export default function StatePage({ params }: { params: { state: string } }) {
   const faq = [
     {
       q: `How much does press release distribution cost in ${state}?`,
-      a: `$49 to publish on ${paper.name} alone. $149 to publish across all ${TOTAL_NEWSPAPERS} newspapers in the network, one in every state we cover — which works out at about $3 per newspaper.`,
+      a: `$49 to publish on ${paper.name} alone, $94 for ten newspapers in one region, and $149 across all ${TOTAL_NEWSPAPERS} newspapers in the network, one in every state we cover — which works out at about $3 per newspaper.`,
     },
     {
       q: `Which newspaper covers ${state}?`,
@@ -150,11 +150,20 @@ export default function StatePage({ params }: { params: { state: string } }) {
             get the article&apos;s permanent URL and a report listing every link.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
+            {/* The state travels with the click, so the order form opens on
+                this newspaper instead of asking again for what the visitor
+                already told us by being on this page. */}
             <Link
-              href="/order"
+              href={`/order?package=local&states=${encodeURIComponent(state)}`}
               className="inline-flex items-center gap-2 rounded-lg bg-brand-red px-6 py-3 font-semibold hover:bg-red-700"
             >
-              Order for {state} <ArrowRight className="h-4 w-4" />
+              Publish in {state} — $49 <ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link
+              href="/order?package=national"
+              className="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-brand-navy hover:bg-white/90"
+            >
+              All {TOTAL_NEWSPAPERS} newspapers — $149
             </Link>
             <Link
               href="/sample-report"
@@ -196,18 +205,31 @@ export default function StatePage({ params }: { params: { state: string } }) {
                 </thead>
                 <tbody>
                   <tr className="border-t border-slate-100">
-                    <td className="px-4 py-3">{paper.name} only</td>
+                    <td className="px-4 py-3">
+                      <Link
+                        href={`/order?package=local&states=${encodeURIComponent(state)}`}
+                        className="text-brand-red hover:underline"
+                      >
+                        {paper.name} only
+                      </Link>
+                    </td>
                     <td className="px-4 py-3 text-right font-semibold text-brand-navy">$49</td>
                     <td className="px-4 py-3 text-right text-slate-500">$49</td>
                   </tr>
                   <tr className="border-t border-slate-100">
-                    <td className="px-4 py-3">10 newspapers, one region</td>
-                    <td className="px-4 py-3 text-right font-semibold text-brand-navy">$99</td>
-                    <td className="px-4 py-3 text-right text-slate-500">$9.90</td>
+                    <td className="px-4 py-3">
+                      <Link href="/order?package=regional" className="text-brand-red hover:underline">
+                        10 newspapers, one region
+                      </Link>
+                    </td>
+                    <td className="px-4 py-3 text-right font-semibold text-brand-navy">$94</td>
+                    <td className="px-4 py-3 text-right text-slate-500">$9.40</td>
                   </tr>
                   <tr className="border-t border-slate-100 bg-red-50/40">
                     <td className="px-4 py-3 font-medium">
-                      All {TOTAL_NEWSPAPERS} newspapers, one per state
+                      <Link href="/order?package=national" className="text-brand-red hover:underline">
+                        All {TOTAL_NEWSPAPERS} newspapers, one per state
+                      </Link>
                     </td>
                     <td className="px-4 py-3 text-right font-bold text-brand-navy">$149</td>
                     <td className="px-4 py-3 text-right text-slate-500">$3.04</td>
@@ -332,10 +354,10 @@ export default function StatePage({ params }: { params: { state: string } }) {
             either way.
           </p>
           <Link
-            href="/order"
+            href={`/order?package=local&states=${encodeURIComponent(state)}`}
             className="mt-6 inline-flex items-center gap-2 rounded-lg bg-brand-red px-8 py-3 font-semibold hover:bg-red-700"
           >
-            Start your order <ArrowRight className="h-4 w-4" />
+            Publish in {state} <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </section>
