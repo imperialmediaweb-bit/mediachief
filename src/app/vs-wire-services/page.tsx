@@ -5,7 +5,7 @@ import { TOTAL_NEWSPAPERS } from "@/data/newspapers";
 import { SITE } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Media Chief vs a Press Release Wire — What You Actually Get",
+  title: "Compared to a Press Release Wire — What You Actually Get",
   description: `What $149 buys here against what a wire service gives you: where the article lives, what URL it gets, how long it stays, and what you can check afterwards. Honest about where a wire is the better buy.`,
   alternates: { canonical: "/vs-wire-services" },
 };
