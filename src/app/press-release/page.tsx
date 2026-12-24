@@ -5,7 +5,7 @@ import { STATES, stateSlug } from "@/data/states";
 import { SITE } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: `Press Release Distribution by State — ${SITE.name}`,
+  title: "Press Release Distribution by State",
   description: `Press release distribution in all ${TOTAL_NEWSPAPERS} US states we cover. $49 for one state, $149 for the whole network. Pick your state to see its newspaper, its cities and the price.`,
   alternates: { canonical: "/press-release" },
 };

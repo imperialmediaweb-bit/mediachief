@@ -27,7 +27,7 @@ export function generateMetadata({ params }: { params: { state: string } }): Met
   const d = dataFor(params.state);
   if (!d) return {};
   return {
-    title: `Press Release Distribution in ${d.state} — $149 | ${SITE.name}`,
+    title: `Press Release Distribution in ${d.state} — $49 a State`,
     description: `Publish your press release on ${d.paper.name}, a ${d.state} news site, for $149. Real article page, permanent link, full report. Covers ${d.info.cities.slice(0, 3).join(", ")} and the rest of the state.`,
     alternates: { canonical: `/press-release/${params.state}` },
     openGraph: {
